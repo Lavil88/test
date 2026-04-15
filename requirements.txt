@@ -1,0 +1,12 @@
+# Streamlit web app framework
+streamlit>=1.32.0
+
+# Data handling
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Visualization library used with Streamlit
+altair>=5.0.0
+
+# File parsing support (used internally by pandas)
+pyarrow>=15.0.0
